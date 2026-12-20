@@ -1,3 +1,5 @@
+import { StartButton } from "@/components/StartButton";
+
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 px-6 py-16 text-center">
@@ -8,6 +10,9 @@ export default function Home() {
         <br />
         想像したその姿を、現実にしよう。
       </p>
+      <div className="mt-6 flex w-full justify-center">
+        <StartButton />
+      </div>
     </main>
   );
 }
