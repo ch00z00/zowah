@@ -6,7 +6,7 @@ export default function Home() {
       <p className="max-w-sm text-sm leading-7 text-muted">
         1年後の自分を想像して、ゾワッとする。
         <br />
-        その感覚を、折れそうな日にももう一度。
+        想像したその姿を、現実にしよう。
       </p>
     </main>
   );
